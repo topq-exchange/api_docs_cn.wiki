@@ -367,7 +367,7 @@
 | marketId    |true          |string    |市场id |||
 | price    |true          |int    | 下单价格 |||
 
-> BW的下单接口为异步下单接口，是否下单成功，请调用订单状态查询接口进行最终的确认；
+> TopQ的下单接口为异步下单接口，是否下单成功，请调用订单状态查询接口进行最终的确认；
 
 #### 响应数据:
 
@@ -397,7 +397,7 @@
 | entrustId      |true          |int    |订单id|||
 | marketId    |true          |string    |市场id |||
 
-> BW的撤单接口为异步接口，是否撤单成功，请调用订单状态查询接口进行最终的确认；
+> TopQ的撤单接口为异步接口，是否撤单成功，请调用订单状态查询接口进行最终的确认；
 
 #### 响应数据:
 
@@ -590,9 +590,9 @@ memo 格式，如：EOS
 {
     "datas":{
         "isMemo":true,                                // 是否为memo 格式，false：否，true ：是
-        "address":"bweosdeposit_787928102918558272",  // 充币地址
+        "address":"eosdeposit_787928102918558272",  // 充币地址
         "memo":"787928102918558272",                  // 币种memo
-        "account":"bweosdeposit"                      // 币种账户
+        "account":"eosdeposit"                      // 币种账户
     },
     "resMsg":{
         "message":"success !",
@@ -646,7 +646,7 @@ memo 格式，如：EOS
                 "amount":"54.753589700000000000",                    // 充币数量
                 "txId":"INNER_SYSTEM_TRANSFER_1198941",              // 交易id
                 "confirmTimes":0,                                    // 确认数
-                "depositAddress":"bweosdeposit_787928102918558272",  // 充币地址
+                "depositAddress":"eosdeposit_787928102918558272",  // 充币地址
                 "createTime":"2019-09-02 20:36:08.0",                // 充币时间
                 "status":1,                                          // 充币状态， 0:未到账，1:已到账
                 "currencyTypeId":7                                   // 币种id
