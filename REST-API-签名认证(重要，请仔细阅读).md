@@ -65,7 +65,7 @@ headers = {
 * 请求
 ```
 //以下是伪代码
-url = https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/getEntrustById?entrustId=E658098948790XXX4336&marketId=318
+url = https://www.topliq.com/exchange/entrust/controller/website/EntrustController/getEntrustById?entrustId=E658098948790XXX4336&marketId=318
 httpObject.request('url': url, 'method': 'GET', 'body': NULL, 'headers': headers);
 ```
 
@@ -114,6 +114,6 @@ headers = {
 * 请求
 ```
 //以下是伪代码,
-url = https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/addEntrust
+url = https://www.topliq.com/exchange/entrust/controller/website/EntrustController/addEntrust
 httpObject.request('url': url, 'method': 'POST', 'body': content, 'headers': headers);
 ```
