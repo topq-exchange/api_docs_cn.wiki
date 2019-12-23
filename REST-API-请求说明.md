@@ -4,7 +4,7 @@ Top
 Q为用户提供了一套完备的API，可以帮用户快速接入TopQ交易系统，实现程序化交易。
 
 #### 1.访问地址
-* 域名地址:https://www.topqliq.com/
+* 域名地址:https://www.topliq.com/
 
 #### 2.REST API 提供的功能
 * [市场行情](https://github.com/topq-exchange/api_docs_cn/wiki/REST-API-Reference#%E5%B8%82%E5%9C%BA%E8%A1%8C%E6%83%85)
