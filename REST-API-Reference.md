@@ -72,7 +72,7 @@
 
 #### 例:
 
-> <https://www.topqliq.com/api/data/v1/klines?marketId=281&type=1M>
+> <https://www.topliq.com/api/data/v1/klines?marketId=281&type=1M>
 
 #### 响应数据:
 
@@ -118,7 +118,7 @@
 | marketName    |false          |string |市场名，和市场id传一个即可|||
 
 #### 例:
-> <https://www.topqliq.com/api/data/v1/ticker?marketId=281>
+> <https://www.topliq.com/api/data/v1/ticker?marketId=281>
 
 #### 响应数据:
 
@@ -159,7 +159,7 @@
 | dataSize       |false          |int    |数据量，最多为20||0<=dataSize<=20|
 
 #### 例:
-> <https://www.topqliq.com/api/data/v1/trades?marketId=281&dataSize=2>
+> <https://www.topliq.com/api/data/v1/trades?marketId=281&dataSize=2>
 
 #### 响应数据:
 
@@ -199,7 +199,7 @@
 | dataSize       |false          |int    |数据条数，最多为50||0<=dataSize<=50|
 
 #### 例:
-> <https://www.topqliq.com/api/data/v1/entrusts?marketId=281&dataSize=2>
+> <https://www.topliq.com/api/data/v1/entrusts?marketId=281&dataSize=2>
 
 #### 响应数据:
 ```
@@ -239,7 +239,7 @@
 
 #### 例:
 
-> <https://www.topqliq.com/exchange/config/controller/website/marketcontroller/getByWebId>
+> <https://www.topliq.com/exchange/config/controller/website/marketcontroller/getByWebId>
 
 #### 响应数据:
 
@@ -277,7 +277,7 @@
 
 #### 例：
 
-> <https://www.topqliq.com/exchange/config/controller/website/currencycontroller/getCurrencyList>
+> <https://www.topliq.com/exchange/config/controller/website/currencycontroller/getCurrencyList>
 
 #### 响应数据:
 
@@ -420,7 +420,7 @@
 
 #### 例:
 ```
-https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/getEntrustById?entrustId=E6581108027628212224&marketId=318
+https://www.topliq.com/exchange/entrust/controller/website/EntrustController/getEntrustById?entrustId=E6581108027628212224&marketId=318
 ```
 
 #### 请求参数:
@@ -467,7 +467,7 @@ https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/ge
 
 #### 例:
 ```
-https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/getUserEntrustRecordFromCacheWithPage?marketId=318&pageIndex=1&pageSize=10
+https://www.topliq.com/exchange/entrust/controller/website/EntrustController/getUserEntrustRecordFromCacheWithPage?marketId=318&pageIndex=1&pageSize=10
 ```
 
 #### 请求参数:
@@ -520,7 +520,7 @@ https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/ge
 
 #### 例:
 ```
-https://www.topqliq.com/exchange/entrust/controller/website/EntrustController/getUserEntrustList?marketId=318
+https://www.topliq.com/exchange/entrust/controller/website/EntrustController/getUserEntrustList?marketId=318
 ```
 
 #### 请求参数:
@@ -669,7 +669,7 @@ memo 格式，如：EOS
 
 #### 例:
 ```
-https://www.topqliq.com/exchange/fund/controller/website/fundwebsitecontroller/getwithdrawaddress?currencyId=7&pageIndex=1&pageSize=2
+https://www.topliq.com/exchange/fund/controller/website/fundwebsitecontroller/getwithdrawaddress?currencyId=7&pageIndex=1&pageSize=2
 ```
 
 #### 请求参数:
@@ -717,7 +717,7 @@ https://www.topqliq.com/exchange/fund/controller/website/fundwebsitecontroller/g
 
 #### 例:
 ```
-https://www.topqliq.com/exchange/fund/controller/website/fundwebsitecontroller/getpayoutcoinrecord?currencyId=7&pageIndex=1&pageSize=2&tab=all
+https://www.topliq.com/exchange/fund/controller/website/fundwebsitecontroller/getpayoutcoinrecord?currencyId=7&pageIndex=1&pageSize=2&tab=all
 ```
 
 #### 请求参数:
